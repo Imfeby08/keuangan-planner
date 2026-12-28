@@ -1,0 +1,6 @@
+{
+  "name": "Keuangan & Planner", "short_name": "Keuangan", "description": "Catat keuangan pribadi dan atur harimu di satu tempat.", "lang": "id",
+  "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#FBF7F0", "theme_color": "#FBF7F0",
+  "icons": [ { "src": "img/ikon-192.png", "sizes": "192x192", "type": "image/png" }, { "src": "img/ikon-512.png", "sizes": "512x512", "type": "image/png" }, { "src": "img/ikon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" } ],
+  "shortcuts": [ { "name": "Daftar Belanja", "url": "./#/keuangan/belanja" }, { "name": "Planner hari ini", "url": "./#/planner/harian" } ]
+}
